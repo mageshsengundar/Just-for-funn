@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For my Bestever Priya....💗</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;900&family=Playfair+Display:ital,wght@0,700;1,600&family=Indie+Flower&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --pink-light: #F7D9E6;
+            --pink-main: #F7B5CF;
+            --pink-dark: #d84b5a;
+            --bg-color: #FBF5F4;
+            --card-bg: #f7efe9;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            background: var(--bg-color);
+            color: #1f1f1f;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Page Container */
+        .page {
+            display: none;
+            max-width: 500px;
+            width: 90%;
+            padding: 40px 20px;
+            text-align: center;
+            background: var(--card-bg);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            margin: auto;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .page.active { display: block; }
+
+        /* Typography */
+        h1 { font-family: 'Playfair Display', serif; color: var(--pink-main); margin-bottom: 10px; }
+        .dumbo { font-weight: 900; letter-spacing: 2px; color: var(--pink-main); }
+        .letter-text { font-family: 'Indie Flower', cursive; font-size: 1.2rem; line-height: 1.6; text-align: left; }
+
+        /* Heart Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin: 30px auto;
+            width: fit-content;
+        }
+
+        .heart {
+            width: 60px;
+            height: 60px;
+            border: 2px dashed var(--pink-main);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            background: white;
+            border-radius: 12px;
+            font-size: 24px;
+            transition: 0.3s;
+        }
+
+        .heart.filled {
+            background: var(--pink-dark);
+            border-style: solid;
+            transform: scale(1.1);
+        }
+
+        /* Navigation */
+        .nav-container {
+            margin-top: 20px;
+            margin-bottom: 40px;
+            display: flex;
+            gap: 20px;
+        }
+
+        button {
+            background: var(--pink-light);
+            border: none;
+            padding: 12px 25px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        button:hover { background: var(--pink-main); color: white; }
+        button:disabled { opacity: 0.3; cursor: not-allowed; }
+
+        img { border-radius: 15px; max-width: 100%; height: auto; margin: 15px 0; }
+
+        .music-player {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="page1" class="page active">
+        <p style="letter-spacing: 2px; font-size: 0.8rem;">For my favourite person Priya....💝</p>
+        <h1 class="dumbo">✦..... D U M B O O O .....✦</h1>
+        <div style="position: relative; margin: 20px 0;">
+            <i style="font-family: 'Playfair Display';">Wish you a </i>
+            <span style="background: var(--pink-light); padding: 2px 10px; border-radius: 5px; transform: rotate(-5deg); display: inline-block;"><i>really</i></span>
+        </div>
+        <h2 style="font-weight: 900; font-size: 2.5rem; margin: 5px 0;"><i> ✨ Happy New Year ✨ </i></h2>
+        <p><i> I wanted you to be in my life as you were in 2025...💝,</i><br>Just be as you are.....<br><br> It was an Beautiful year and most unforgotable for me as u made that year so special for me ...💗<br>
+        <i>Hopefully as like that You will be in 2026....</i><br><br>Would You be like that for me please......🤌💝</p>
+        <img src="C:\Users\world\OneDrive\Desktop\hny\sanrio.gif" width="200px" height="400" alt="saniro.gif">
+    </div>
+
+</body>
+</html>
